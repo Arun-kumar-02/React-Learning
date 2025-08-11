@@ -8,10 +8,15 @@ import Footer from './componrnt/Footer'
 import Button from './componrnt/Button'
 import StateComp from './componrnt/StateComp'
 import Array from './componrnt/Array'
+import Comp1 from './componrnt/Comp1'
+import Comp2 from './componrnt/Comp2'
 
 function App() {
-  const [count, setCount] = useState(0)
-  
+  const [data, setData] = useState(0);
+  function increment(d)
+  {
+    setData(data+d);
+  }
   return (
     <>
       
@@ -21,7 +26,9 @@ function App() {
       <Button />
       <StateComp />
       <Array />
-    </>
+      <Comp1 data={data} increment={increment}/>
+      <Comp2 />
+      </>
   )
 }
 
