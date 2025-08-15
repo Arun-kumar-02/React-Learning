@@ -1,0 +1,12 @@
+.task{
+    height: 50px;
+    font-size: 20px;
+    padding: 0 10px;
+    width: 80px;
+}
+
+.taskContainer{
+    border: solid 2px white;
+    border-radius: 5px;
+    
+}

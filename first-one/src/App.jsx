@@ -10,6 +10,8 @@ import StateComp from './componrnt/StateComp'
 import Array from './componrnt/Array'
 import Comp1 from './componrnt/Comp1'
 import Comp2 from './componrnt/Comp2'
+import RegistrationForm from './componrnt/RegistrationForm'
+import RegistrationFormUn from './componrnt/RegistratioFormUn'
 
 function App() {
   const [data, setData] = useState(0);
@@ -28,6 +30,8 @@ function App() {
       <Array />
       <Comp1 data={data} increment={increment}/>
       <Comp2 />
+      <RegistrationForm />
+      <RegistrationFormUn />
       </>
   )
 }
